@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Escola Digital - Inscrição</title>
+</head>
+<body>
+
+
+    <main>
+        <section class="formulario-section">
+            <h2>Formulario de Inscrição</h2>
+
+            <form method="post" action="enviaparabancodedados.php" class="formulario">
+                <fieldset>
+                    <legend>Dados Pessoais</legend>
+
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" name="nome" required>
+
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone" name="telefone">
+
+                    <label for="idade">Idade</label>
+                    <input type="number" id="idade" name="idade" min="16" max="80">
+                </fieldset>
+            
+                <fieldset>
+                    <legend>Curso de Interesse</legend>
+
+                    <label for="curso">Escolha o Curso:</label>
+                    <select id="curso" name="curso" required>
+                        <option value="">Selecione um Curso</option>
+                        <option value="html-css">Programação</option>
+                        <option value="javascript">Contabilidade</option>
+                        <option value="python">Marketing</option>
+                        <option value="design">Vendas</option>
+                    </select>
+                
+                    <label>Modalidade Preferida:</label>
+                    <div class="radio group">
+                        <input type="radio" id="online" name="modalidade" value="online">
+                        <label for="online">Online</label>
+                        
+                        <input type="radio" id="presencial" name="modalidade" value="presencial">
+                        <label for="presencial">Presencial</label>
+
+                        <input type="radio" id="hibrido" name="modalidade" value="hibrido">
+                        <label for="hibrido">Hibrido</label>
+                    </div>
+                </fieldset>  
+                
+                <fieldset>
+                    <legend>Informações Adicionais</legend>
+
+                    <label>Horarios Disponiveis</label>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="manha" name="horarios" value="manha">
+                        <label for="manha">Manhã</label>
+
+                        <input type="checkbox" id="tarde" name="horarios" value="tarde">
+                        <label for="tarde">Tarde</label>
+
+                        <input type="checkbox" id="noite" name="horarios" value="noite">
+                        <label for="noite">Noite</label>
+                    </div>
+                    <label for="observacoes">Observações</label>
+                    <textarea id="observacoes" name="observacoes" rows="4" placeholder="Conte-nos mais sobre o que desejaria aprender mais..."></textarea>
+                </fieldset>
+
+                <div class="botoes"></div>
+                    <button type="submit">Enviar Inscrição</button>
+                    <button type="reset">Limpar Formulario</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Escola Digital. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
